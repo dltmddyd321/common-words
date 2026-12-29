@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>다들 하는 말 | 우리 가게 소개글 속 흔한 표현 찾기</title>
-  <meta name="description" content="가게 소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현에 줄을 긋고 몇 건에 나왔는지 보여 줍니다.">
+  <meta name="description" content="가게 소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현을 찾아 구체화하기·덜어내기·살리고 보강하기 세 갈래로 교정 메모를 드리고, 고치는 동안 탐지 개수 변화를 실시간으로 비교해 보여 줍니다.">
   <link rel="canonical" href="https://dltmddyd321.github.io/common-words/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
@@ -22,7 +22,7 @@
 <header>
   <p class="name">다들 하는 말</p>
   <h1>우리 가게 소개, <span>다들 하는 말인가요?</span></h1>
-  <p>소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현에 줄을 긋고, 몇 건에 나왔는지 적어 드립니다.</p>
+  <p>소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현에 줄을 긋고, 세 갈래 교정 메모를 드립니다. 고쳐 쓰는 동안 탐지 개수가 어떻게 바뀌는지 실시간으로 비교해 보세요.</p>
 </header>
 
 <main>
@@ -47,14 +47,30 @@
   <section id="results" aria-labelledby="summary" hidden>
     <p id="highlight"></p>
     <ul class="legend">
-      <li><mark class="style">꾸밈말</mark></li>
-      <li><mark class="feature">서비스 특징</mark></li>
+      <li><mark class="tier-concretize">구체화하기</mark> 모호한 꾸밈말</li>
+      <li><mark class="tier-cut">덜어내기</mark> 근거 없는 단정·인사말</li>
+      <li><mark class="tier-keep">살리고 보강하기</mark> 구체적인 서비스 특징</li>
       <li><sup>숫자</sup> 그 표현이 나온 AI 답변 수</li>
     </ul>
 
+    <section id="compare" class="compare" aria-labelledby="compare-title" hidden>
+      <div class="compare-head">
+        <h3 id="compare-title">처음 분석한 원문 → 지금 글</h3>
+        <button type="button" id="resnapshot" class="text-button">지금 글을 원문으로 다시 찍기</button>
+      </div>
+      <p id="compare-hint" class="note"></p>
+      <dl id="compare-grid" class="compare-grid"></dl>
+      <details class="snapshot-details">
+        <summary>처음 분석한 원문 보기</summary>
+        <p id="snapshot-text"></p>
+      </details>
+      <p class="note compare-note">점수나 예상 성과가 아니라 글에서 탐지된 자리 수입니다. 구체화·덜어내기 후보는 줄어들수록, 관찰된 특징 표현은 늘어날수록 이 안내의 방향과 맞습니다.</p>
+    </section>
+
     <h2 id="summary" aria-live="polite"></h2>
     <p id="sample" class="note"></p>
-    <ol id="hits"></ol>
+
+    <div id="tier-groups" class="tier-groups"></div>
 
     <div class="questions">
       <h3>이런 이야기를 더해 보세요</h3>
@@ -71,6 +87,7 @@
 <footer>
   <p id="source"></p>
   <p>이 수치는 AI 답변 표본의 관찰 빈도이며 실제 가게 소개글의 사용률이나 고객 수요를 나타내지 않습니다. 표현 목록은 직접 선정했으며 모든 표현을 분석하지 않습니다.</p>
+  <p>같은 AI 답변에서 함께 관찰된 구체적 단어가 집계된 표현에만 그 실제 건수를 보여 드리며, 없는 표현의 수치는 지어내지 않습니다. 표본에서 관찰되지 않은 표현은 ‘미관찰’로 적을 뿐 ‘유일한 강점’이라는 뜻이 아닙니다.</p>
   <p>출처 <a href="https://www.genrank.com/ko-kr">GenRank.com</a> · 표현 선정과 집계는 자체적으로 했습니다. <a href="https://github.com/dltmddyd321/common-words">코드와 집계 방법</a></p>
 </footer>
 <script type="module" src="app.js"></script>
