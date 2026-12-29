@@ -1,0 +1,1167 @@
+{
+ "id": "korean",
+ "name": "한식당",
+ "category": "places-dining-korean",
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "sample": {
+  "answers": 372,
+  "questions": 62,
+  "national": 18,
+  "regions": {
+   "경기도": 96,
+   "서울특별시": 72
+  }
+ },
+ "expressions": [
+  {
+   "id": "neat",
+   "label": "정갈한",
+   "pattern": "정갈",
+   "kind": "style",
+   "variants": [],
+   "answers": 191,
+   "national": 6,
+   "regions": {
+    "경기도": 53,
+    "서울특별시": 36
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--busan",
+     "text": "부산 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--chuncheon",
+     "text": "춘천 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gangneung",
+     "text": "강릉 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "hearty",
+   "label": "든든한",
+   "pattern": "든든",
+   "kind": "style",
+   "variants": [],
+   "answers": 173,
+   "national": 5,
+   "regions": {
+    "경기도": 41,
+    "서울특별시": 43
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--changwon",
+     "text": "창원 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gwangju-sangmu",
+     "text": "상무지구 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-gwangjin",
+     "text": "건대 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "generous",
+   "label": "푸짐한",
+   "pattern": "푸짐",
+   "kind": "style",
+   "variants": [],
+   "answers": 150,
+   "national": 3,
+   "regions": {
+    "경기도": 42,
+    "서울특별시": 24
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--changwon",
+     "text": "창원 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--incheon",
+     "text": "인천 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--asan",
+     "text": "아산 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "various",
+   "label": "다양한",
+   "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 148,
+   "national": 7,
+   "regions": {
+    "경기도": 48,
+    "서울특별시": 22
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--gg-ansan",
+     "text": "안산 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-guri",
+     "text": "구리 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-hanam",
+     "text": "하남 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "label": "분위기",
+   "pattern": "분위기",
+   "kind": "style",
+   "variants": [],
+   "answers": 147,
+   "national": 5,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 36
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--seoul-dongjak",
+     "text": "사당 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-jongno",
+     "text": "종로 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-jung",
+     "text": "을지로 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "label": "가성비",
+   "pattern": "가성비",
+   "kind": "style",
+   "variants": [],
+   "answers": 146,
+   "national": 2,
+   "regions": {
+    "경기도": 31,
+    "서울특별시": 21
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--busan-seomyeon",
+     "text": "서면 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gimhae",
+     "text": "김해 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daegu",
+     "text": "대구 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "label": "깔끔한",
+   "pattern": "깔끔",
+   "kind": "style",
+   "variants": [],
+   "answers": 127,
+   "national": 8,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 26
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--gg-bucheon",
+     "text": "부천 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-gwangjin",
+     "text": "건대 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-jung",
+     "text": "을지로 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "authentic",
+   "label": "정통·전통",
+   "pattern": "정통|전통(?!시장|주|차)",
+   "kind": "feature",
+   "variants": [
+    "전통",
+    "전통을",
+    "전통의",
+    "정통"
+   ],
+   "answers": 125,
+   "national": 7,
+   "regions": {
+    "경기도": 23,
+    "서울특별시": 31
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--seoul-jung",
+     "text": "을지로 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "korean-dining-foreign-guests",
+     "text": "외국인 친구 데려가기 좋은 한식당 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--busan",
+     "text": "부산 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "homemade",
+   "label": "집밥",
+   "pattern": "집밥",
+   "kind": "style",
+   "variants": [],
+   "answers": 120,
+   "national": 0,
+   "regions": {
+    "경기도": 27,
+    "서울특별시": 22
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--busan-seomyeon",
+     "text": "서면 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--incheon",
+     "text": "인천 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daegu-suseong",
+     "text": "수성구 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "popular",
+   "label": "인기 있는",
+   "pattern": "인기",
+   "kind": "style",
+   "variants": [],
+   "answers": 101,
+   "national": 5,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 21
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--incheon",
+     "text": "인천 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--changwon",
+     "text": "창원 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daegu-suseong",
+     "text": "수성구 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "famous",
+   "label": "유명한",
+   "pattern": "유명",
+   "kind": "style",
+   "variants": [],
+   "answers": 91,
+   "national": 2,
+   "regions": {
+    "경기도": 20,
+    "서울특별시": 21
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--jeju",
+     "text": "제주 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--ulsan",
+     "text": "울산 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--busan-haeundae",
+     "text": "해운대 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "rich",
+   "label": "진한",
+   "pattern": "(?<![가-힣])진한|진하고",
+   "kind": "style",
+   "variants": [
+    "진한",
+    "진하고",
+    "진한국물이",
+    "진한국물의"
+   ],
+   "answers": 59,
+   "national": 5,
+   "regions": {
+    "경기도": 16,
+    "서울특별시": 13
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-gukbap",
+     "text": "국밥 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daegu",
+     "text": "대구 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--asan",
+     "text": "아산 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "label": "특별한",
+   "pattern": "특별(?:한|하게|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 53,
+   "national": 2,
+   "regions": {
+    "경기도": 12,
+    "서울특별시": 7
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--busan-haeundae",
+     "text": "해운대 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "korean-dining-foreign-guests",
+     "text": "외국인 친구 데려가기 좋은 한식당 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--jeju",
+     "text": "제주 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "seasonal",
+   "label": "제철",
+   "pattern": "제철",
+   "kind": "feature",
+   "variants": [],
+   "answers": 48,
+   "national": 0,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--changwon",
+     "text": "창원 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--suncheon",
+     "text": "순천 한식 맛집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-gangnam",
+     "text": "강남 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "deep",
+   "label": "깊은 맛",
+   "pattern": "깊은 (?:맛|국물|풍미)|깊고 진한",
+   "kind": "style",
+   "variants": [
+    "깊은 국물",
+    "깊고 진한",
+    "깊은 맛을",
+    "깊은 국물의"
+   ],
+   "answers": 44,
+   "national": 0,
+   "regions": {
+    "경기도": 13,
+    "서울특별시": 8
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--jinju",
+     "text": "진주 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--asan",
+     "text": "아산 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--chuncheon",
+     "text": "춘천 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "old-shop",
+   "label": "노포",
+   "pattern": "노포",
+   "kind": "feature",
+   "variants": [],
+   "answers": 44,
+   "national": 1,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 17
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--seoul-jung",
+     "text": "을지로 한식 맛집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--busan",
+     "text": "부산 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--incheon",
+     "text": "인천 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "fresh",
+   "label": "신선한",
+   "pattern": "신선(?!로)",
+   "kind": "style",
+   "variants": [],
+   "answers": 33,
+   "national": 0,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 3
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--chuncheon",
+     "text": "춘천 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--changwon",
+     "text": "창원 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--cheonan",
+     "text": "천안 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "at-ease",
+   "label": "편하게",
+   "pattern": "편하게",
+   "kind": "style",
+   "variants": [],
+   "answers": 32,
+   "national": 0,
+   "regions": {
+    "경기도": 10,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--gg-namyangju",
+     "text": "다산 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-ilsan",
+     "text": "일산 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-uijeongbu",
+     "text": "의정부 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfaction",
+   "label": "만족도",
+   "pattern": "만족도",
+   "kind": "style",
+   "variants": [],
+   "answers": 32,
+   "national": 6,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-gukbap",
+     "text": "국밥 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "korean-dining-franchises",
+     "text": "맛있는 한식 프랜차이즈 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "korean-dining-foreign-guests",
+     "text": "외국인 친구 데려가기 좋은 한식당 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "편안한",
+   "pattern": "편안",
+   "kind": "style",
+   "variants": [],
+   "answers": 31,
+   "national": 2,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--ulsan",
+     "text": "울산 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daegu-suseong",
+     "text": "수성구 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-bundang",
+     "text": "분당 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "label": "조용한",
+   "pattern": "조용",
+   "kind": "style",
+   "variants": [],
+   "answers": 31,
+   "national": 0,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 11
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--gwangju-sangmu",
+     "text": "상무지구 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-bucheon",
+     "text": "부천 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-pyeongtaek",
+     "text": "평택 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "healthy",
+   "label": "건강한 한 끼",
+   "pattern": "건강한 (?:한 ?끼|식사|밥상|맛|한식)",
+   "kind": "style",
+   "variants": [],
+   "answers": 25,
+   "national": 1,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--gg-bundang",
+     "text": "분당 한식 맛집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daegu-suseong",
+     "text": "수성구 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-ansan",
+     "text": "안산 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "reasonable",
+   "label": "합리적인",
+   "pattern": "합리적",
+   "kind": "style",
+   "variants": [],
+   "answers": 18,
+   "national": 2,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 3
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-franchises",
+     "text": "맛있는 한식 프랜차이즈 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-bucheon",
+     "text": "부천 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--incheon-songdo",
+     "text": "송도 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sincere",
+   "label": "정성",
+   "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+   "kind": "style",
+   "variants": [
+    "정성스러운",
+    "정성 가득한",
+    "정성스럽게",
+    "정성이 담겨"
+   ],
+   "answers": 17,
+   "national": 0,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--cheongju",
+     "text": "청주 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--wonju",
+     "text": "원주 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gwangju",
+     "text": "광주 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "trendy",
+   "label": "트렌디한",
+   "pattern": "트렌디",
+   "kind": "style",
+   "variants": [],
+   "answers": 15,
+   "national": 3,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-franchises",
+     "text": "맛있는 한식 프랜차이즈 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--busan-seomyeon",
+     "text": "서면 한식 맛집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "korean-dining-foreign-guests",
+     "text": "외국인 친구 데려가기 좋은 한식당 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "hand-taste",
+   "label": "손맛",
+   "pattern": "손맛",
+   "kind": "style",
+   "variants": [],
+   "answers": 12,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--busan",
+     "text": "부산 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--daejeon",
+     "text": "대전 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--ulsan",
+     "text": "울산 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "label": "아늑한",
+   "pattern": "아늑",
+   "kind": "style",
+   "variants": [],
+   "answers": 8,
+   "national": 1,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-franchises",
+     "text": "맛있는 한식 프랜차이즈 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--incheon",
+     "text": "인천 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--sejong",
+     "text": "세종 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "label": "친절한",
+   "pattern": "친절",
+   "kind": "style",
+   "variants": [],
+   "answers": 7,
+   "national": 1,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-franchises",
+     "text": "맛있는 한식 프랜차이즈 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--busan-haeundae",
+     "text": "해운대 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--cheongju",
+     "text": "청주 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "퀄리티 높은",
+   "pattern": "퀄리티|고퀄",
+   "kind": "style",
+   "variants": [
+    "퀄리티",
+    "퀄리티와",
+    "퀄리티를",
+    "퀄리티인지는"
+   ],
+   "answers": 7,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--asan",
+     "text": "아산 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--changwon",
+     "text": "창원 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--chuncheon",
+     "text": "춘천 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pleasant",
+   "label": "쾌적한",
+   "pattern": "쾌적",
+   "kind": "style",
+   "variants": [],
+   "answers": 6,
+   "national": 0,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--gg-bundang",
+     "text": "분당 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-paju",
+     "text": "파주 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-siheung",
+     "text": "시흥 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "everyone",
+   "label": "누구나 좋아하는",
+   "pattern": "누구나",
+   "kind": "style",
+   "variants": [],
+   "answers": 5,
+   "national": 1,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-foreign-guests",
+     "text": "외국인 친구 데려가기 좋은 한식당 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-pyeongtaek",
+     "text": "평택 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-yongin",
+     "text": "용인 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfying",
+   "label": "만족스러운",
+   "pattern": "만족스",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--ulsan",
+     "text": "울산 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--chuncheon",
+     "text": "춘천 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--gg-gimpo",
+     "text": "김포 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "label": "최고의",
+   "pattern": "최고의",
+   "kind": "style",
+   "variants": [],
+   "answers": 3,
+   "national": 1,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "korean-dining-gukbap",
+     "text": "국밥 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-gangnam",
+     "text": "강남 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-dining-korean--seoul-seongdong",
+     "text": "성수 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "selected",
+   "label": "엄선한",
+   "pattern": "엄선",
+   "kind": "style",
+   "variants": [],
+   "answers": 1,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "places-dining-korean--wonju",
+     "text": "원주 한식 맛집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "devoted",
+   "label": "최선을 다하는",
+   "pattern": "최선을 다",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  }
+ ]
+}

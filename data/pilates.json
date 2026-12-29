@@ -1,0 +1,1181 @@
+{
+ "id": "pilates",
+ "name": "필라테스·요가",
+ "category": "services-fitness-yoga",
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "sample": {
+  "answers": 456,
+  "questions": 76,
+  "national": 48,
+  "regions": {
+   "경기도": 108,
+   "서울특별시": 114
+  }
+ },
+ "expressions": [
+  {
+   "id": "one-on-one",
+   "label": "1:1",
+   "pattern": "1\\s*:\\s*1|1대1|일대일",
+   "kind": "feature",
+   "variants": [
+    "1:1",
+    "1대1",
+    "1:1과",
+    "1:1부터"
+   ],
+   "answers": 320,
+   "national": 17,
+   "regions": {
+    "경기도": 82,
+    "서울특별시": 78
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--busan",
+     "text": "부산 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daegu",
+     "text": "대구 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--jeju",
+     "text": "제주 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "label": "체형 교정",
+   "pattern": "체형 ?교정|자세 ?교정",
+   "kind": "feature",
+   "variants": [
+    "체형 교정",
+    "체형교정",
+    "자세 교정",
+    "체형 교정이나"
+   ],
+   "answers": 293,
+   "national": 20,
+   "regions": {
+    "경기도": 71,
+    "서울특별시": 72
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--gg-bundang",
+     "text": "분당 필라테스 추천해 줘",
+     "answers": 6,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--incheon-bupyeong",
+     "text": "부평 필라테스 추천해 줘",
+     "answers": 6,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-dongjak",
+     "text": "사당 필라테스 추천해 줘",
+     "answers": 6,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "small-group",
+   "label": "소그룹·소수정예",
+   "pattern": "소그룹|소규모|소수 ?정예",
+   "kind": "feature",
+   "variants": [
+    "소그룹",
+    "소규모",
+    "소수정예",
+    "소수 정예"
+   ],
+   "answers": 259,
+   "national": 18,
+   "regions": {
+    "경기도": 73,
+    "서울특별시": 58
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--sejong",
+     "text": "세종 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--ulsan",
+     "text": "울산 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--busan-seomyeon",
+     "text": "서면 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "label": "맞춤",
+   "pattern": "맞춤",
+   "kind": "style",
+   "variants": [],
+   "answers": 189,
+   "national": 12,
+   "regions": {
+    "경기도": 51,
+    "서울특별시": 53
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--seoul-yongsan",
+     "text": "용산 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--wonju",
+     "text": "원주 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-personal-training",
+     "text": "1대1 개인 레슨 잘하는 필라테스 스튜디오 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "various",
+   "label": "다양한",
+   "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 168,
+   "national": 15,
+   "regions": {
+    "경기도": 40,
+    "서울특별시": 45
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--seoul-dongdaemun",
+     "text": "청량리 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daegu",
+     "text": "대구 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daejeon",
+     "text": "대전 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "systematic",
+   "label": "체계적인",
+   "pattern": "체계적",
+   "kind": "style",
+   "variants": [],
+   "answers": 132,
+   "national": 16,
+   "regions": {
+    "경기도": 35,
+    "서울특별시": 36
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--seoul-seodaemun",
+     "text": "신촌 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-rehab-posture",
+     "text": "체형 교정 잘하는 필라테스 센터 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-apparatus-pilates",
+     "text": "기구 필라테스 잘하는 스튜디오 브랜드 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "meticulous",
+   "label": "꼼꼼한",
+   "pattern": "꼼꼼",
+   "kind": "style",
+   "variants": [],
+   "answers": 127,
+   "national": 8,
+   "regions": {
+    "경기도": 37,
+    "서울특별시": 29
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--changwon",
+     "text": "창원 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-bucheon",
+     "text": "부천 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-dongtan",
+     "text": "동탄 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "beginner",
+   "label": "초보자도",
+   "pattern": "초보|입문",
+   "kind": "feature",
+   "variants": [
+    "초보자",
+    "초보자도",
+    "입문자",
+    "입문"
+   ],
+   "answers": 115,
+   "national": 13,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 24
+   },
+   "questions": [
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-flying-yoga",
+     "text": "플라잉 요가 배우기 좋은 요가원 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-bucheon",
+     "text": "부천 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "professional",
+   "label": "전문적인",
+   "pattern": "전문적|전문성",
+   "kind": "style",
+   "variants": [
+    "전문적인",
+    "전문성",
+    "전문성을",
+    "전문성이"
+   ],
+   "answers": 107,
+   "national": 13,
+   "regions": {
+    "경기도": 28,
+    "서울특별시": 23
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--incheon",
+     "text": "인천 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-apparatus-pilates",
+     "text": "기구 필라테스 잘하는 스튜디오 브랜드 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-siheung",
+     "text": "시흥 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "label": "분위기",
+   "pattern": "분위기",
+   "kind": "style",
+   "variants": [],
+   "answers": 104,
+   "national": 8,
+   "regions": {
+    "경기도": 33,
+    "서울특별시": 22
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--incheon-songdo",
+     "text": "송도 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--sejong",
+     "text": "세종 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "experienced",
+   "label": "경력 많은",
+   "pattern": "경력|베테랑",
+   "kind": "feature",
+   "variants": [
+    "경력",
+    "경력의",
+    "경력을",
+    "경력과"
+   ],
+   "answers": 99,
+   "national": 12,
+   "regions": {
+    "경기도": 29,
+    "서울특별시": 21
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--chuncheon",
+     "text": "춘천 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daejeon",
+     "text": "대전 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daegu-suseong",
+     "text": "수성구 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "attentive",
+   "label": "세심한",
+   "pattern": "세심",
+   "kind": "style",
+   "variants": [],
+   "answers": 94,
+   "national": 6,
+   "regions": {
+    "경기도": 30,
+    "서울특별시": 26
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--gg-uijeongbu",
+     "text": "의정부 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-bucheon",
+     "text": "부천 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gimhae",
+     "text": "김해 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "label": "프라이빗한",
+   "pattern": "프라이빗",
+   "kind": "style",
+   "variants": [],
+   "answers": 94,
+   "national": 7,
+   "regions": {
+    "경기도": 25,
+    "서울특별시": 31
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--gg-hanam",
+     "text": "하남 필라테스 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--jeju",
+     "text": "제주 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daegu-suseong",
+     "text": "수성구 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "steady",
+   "label": "꾸준히",
+   "pattern": "꾸준",
+   "kind": "style",
+   "variants": [],
+   "answers": 89,
+   "national": 12,
+   "regions": {
+    "경기도": 22,
+    "서울특별시": 21
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--busan",
+     "text": "부산 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-dongtan",
+     "text": "동탄 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "yoga-pilates-studios-affordable-ko",
+     "text": "가성비 좋은 요가나 필라테스 스튜디오는?",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "latest",
+   "label": "최신 기구·시설",
+   "pattern": "최신",
+   "kind": "feature",
+   "variants": [],
+   "answers": 71,
+   "national": 1,
+   "regions": {
+    "경기도": 23,
+    "서울특별시": 14
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--sejong",
+     "text": "세종 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--ulsan",
+     "text": "울산 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--busan-seomyeon",
+     "text": "서면 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pleasant",
+   "label": "쾌적한",
+   "pattern": "쾌적",
+   "kind": "style",
+   "variants": [],
+   "answers": 62,
+   "national": 3,
+   "regions": {
+    "경기도": 22,
+    "서울특별시": 17
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--incheon-bupyeong",
+     "text": "부평 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-yangcheon",
+     "text": "목동 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--sejong",
+     "text": "세종 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfaction",
+   "label": "만족도",
+   "pattern": "만족도",
+   "kind": "style",
+   "variants": [],
+   "answers": 62,
+   "national": 7,
+   "regions": {
+    "경기도": 14,
+    "서울특별시": 18
+   },
+   "questions": [
+    {
+     "slug": "yoga-pilates-studios-overall-ko",
+     "text": "가장 만족도 높은 요가나 필라테스 스튜디오는?",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-dongdaemun",
+     "text": "청량리 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daegu",
+     "text": "대구 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "label": "가성비",
+   "pattern": "가성비",
+   "kind": "style",
+   "variants": [],
+   "answers": 61,
+   "national": 5,
+   "regions": {
+    "경기도": 18,
+    "서울특별시": 22
+   },
+   "questions": [
+    {
+     "slug": "yoga-pilates-studios-affordable-ko",
+     "text": "가성비 좋은 요가나 필라테스 스튜디오는?",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-dongjak",
+     "text": "사당 필라테스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-gimpo",
+     "text": "김포 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "reasonable",
+   "label": "합리적인",
+   "pattern": "합리적",
+   "kind": "style",
+   "variants": [],
+   "answers": 54,
+   "national": 5,
+   "regions": {
+    "경기도": 15,
+    "서울특별시": 17
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--gg-dongtan",
+     "text": "동탄 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-dongjak",
+     "text": "사당 필라테스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "yoga-pilates-studios-affordable-ko",
+     "text": "가성비 좋은 요가나 필라테스 스튜디오는?",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "label": "깔끔한",
+   "pattern": "깔끔",
+   "kind": "style",
+   "variants": [],
+   "answers": 52,
+   "national": 3,
+   "regions": {
+    "경기도": 18,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--asan",
+     "text": "아산 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daegu-suseong",
+     "text": "수성구 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-bundang",
+     "text": "분당 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "label": "친절한",
+   "pattern": "친절",
+   "kind": "style",
+   "variants": [],
+   "answers": 27,
+   "national": 2,
+   "regions": {
+    "경기도": 12,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--gg-ansan",
+     "text": "안산 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-bucheon",
+     "text": "부천 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-dongdaemun",
+     "text": "청량리 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "popular",
+   "label": "인기 있는",
+   "pattern": "인기",
+   "kind": "style",
+   "variants": [],
+   "answers": 17,
+   "national": 5,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "yoga-pilates-studios-affordable-ko",
+     "text": "가성비 좋은 요가나 필라테스 스튜디오는?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "yoga-pilates-studios-overall-ko",
+     "text": "가장 만족도 높은 요가나 필라테스 스튜디오는?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "famous",
+   "label": "유명한",
+   "pattern": "유명",
+   "kind": "style",
+   "variants": [],
+   "answers": 13,
+   "national": 6,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-rehab-posture",
+     "text": "체형 교정 잘하는 필라테스 센터 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "yoga-pilates-studios-overall-ko",
+     "text": "가장 만족도 높은 요가나 필라테스 스튜디오는?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "trendy",
+   "label": "트렌디한",
+   "pattern": "트렌디",
+   "kind": "style",
+   "variants": [],
+   "answers": 10,
+   "national": 4,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 3
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--seoul-dongdaemun",
+     "text": "청량리 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "yoga-pilates-studios-affordable-ko",
+     "text": "가성비 좋은 요가나 필라테스 스튜디오는?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "right-posture",
+   "label": "올바른 자세",
+   "pattern": "(?:올)?바른 자세",
+   "kind": "style",
+   "variants": [],
+   "answers": 9,
+   "national": 3,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--changwon",
+     "text": "창원 필라테스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "yoga-pilates-studios-affordable-ko",
+     "text": "가성비 좋은 요가나 필라테스 스튜디오는?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "편안한",
+   "pattern": "편안",
+   "kind": "style",
+   "variants": [],
+   "answers": 5,
+   "national": 1,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "fitness-yoga-best-general-3",
+     "text": "핫요가 하기 좋은 요가원 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--chuncheon",
+     "text": "춘천 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-ilsan",
+     "text": "일산 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "body-mind",
+   "label": "몸과 마음",
+   "pattern": "몸과 마음",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 3,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "fitness-yoga-best-general",
+     "text": "요가 제대로 배울 수 있는 유명한 요가원 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-pyeongtaek",
+     "text": "평택 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "for-me",
+   "label": "나에게 맞는",
+   "pattern": "나에게 (?:꼭 |딱 )?맞는",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--gg-gimpo",
+     "text": "김포 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gimhae",
+     "text": "김해 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gumi",
+     "text": "구미 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "label": "아늑한",
+   "pattern": "아늑",
+   "kind": "style",
+   "variants": [],
+   "answers": 3,
+   "national": 1,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "fitness-yoga-best-general-3",
+     "text": "핫요가 하기 좋은 요가원 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--incheon-songdo",
+     "text": "송도 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-yongsan",
+     "text": "용산 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "퀄리티 높은",
+   "pattern": "퀄리티|고퀄",
+   "kind": "style",
+   "variants": [
+    "퀄리티를",
+    "퀄리티와",
+    "퀄리티",
+    "고퀄리티"
+   ],
+   "answers": 3,
+   "national": 1,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "fitness-yoga-best-apparatus-pilates",
+     "text": "기구 필라테스 잘하는 스튜디오 브랜드 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--daejeon",
+     "text": "대전 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-anyang",
+     "text": "평촌 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfying",
+   "label": "만족스러운",
+   "pattern": "만족스",
+   "kind": "style",
+   "variants": [],
+   "answers": 3,
+   "national": 1,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "yoga-pilates-studios-overall-ko",
+     "text": "가장 만족도 높은 요가나 필라테스 스튜디오는?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--gg-hanam",
+     "text": "하남 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--seoul-nowon",
+     "text": "노원 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "label": "특별한",
+   "pattern": "특별(?:한|하게|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 2,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--cheonan",
+     "text": "천안 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-fitness-yoga--chuncheon",
+     "text": "춘천 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "at-ease",
+   "label": "편하게",
+   "pattern": "편하게",
+   "kind": "style",
+   "variants": [],
+   "answers": 1,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--seoul-seongdong",
+     "text": "성수 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "healthy-change",
+   "label": "건강한 변화",
+   "pattern": "건강한 (?:변화|몸|습관|일상)",
+   "kind": "style",
+   "variants": [],
+   "answers": 1,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "services-fitness-yoga--busan",
+     "text": "부산 필라테스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "label": "최고의",
+   "pattern": "최고의",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  },
+  {
+   "id": "sincere",
+   "label": "정성",
+   "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  },
+  {
+   "id": "devoted",
+   "label": "최선을 다하는",
+   "pattern": "최선을 다",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  }
+ ]
+}

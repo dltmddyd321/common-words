@@ -1,0 +1,173 @@
+{
+ "source": "GenRank.com",
+ "method": "표현이 한 번 이상 나온 답변 수입니다. 한 답변이 여러 표현에 세어질 수 있어 서로 더하지 않습니다. AI가 되묻는 문장, 정확성 안내 문장, 링크 주소는 모든 표현에서 똑같이 제외했습니다.",
+ "industries": [
+  {
+   "id": "cafe",
+   "name": "카페",
+   "week": "2026-12-27",
+   "answers": 498,
+   "questions": 83
+  },
+  {
+   "id": "korean",
+   "name": "한식당",
+   "week": "2026-12-27",
+   "answers": 372,
+   "questions": 62
+  },
+  {
+   "id": "hair",
+   "name": "미용실",
+   "week": "2026-12-27",
+   "answers": 492,
+   "questions": 82
+  },
+  {
+   "id": "nail",
+   "name": "네일샵",
+   "week": "2026-12-27",
+   "answers": 432,
+   "questions": 72
+  },
+  {
+   "id": "pilates",
+   "name": "필라테스·요가",
+   "week": "2026-12-27",
+   "answers": 456,
+   "questions": 76
+  },
+  {
+   "id": "florist",
+   "name": "꽃집",
+   "week": "2026-12-27",
+   "answers": 462,
+   "questions": 77
+  }
+ ],
+ "overall": {
+  "answers": 2712,
+  "expressions": [
+   {
+    "id": "various",
+    "label": "다양한",
+    "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+    "answers": 1034
+   },
+   {
+    "id": "mood",
+    "label": "분위기",
+    "pattern": "분위기",
+    "answers": 987
+   },
+   {
+    "id": "clean",
+    "label": "깔끔한",
+    "pattern": "깔끔",
+    "answers": 569
+   },
+   {
+    "id": "value",
+    "label": "가성비",
+    "pattern": "가성비",
+    "answers": 558
+   },
+   {
+    "id": "popular",
+    "label": "인기 있는",
+    "pattern": "인기",
+    "answers": 482
+   },
+   {
+    "id": "trendy",
+    "label": "트렌디한",
+    "pattern": "트렌디",
+    "answers": 421
+   },
+   {
+    "id": "satisfaction",
+    "label": "만족도",
+    "pattern": "만족도",
+    "answers": 399
+   },
+   {
+    "id": "famous",
+    "label": "유명한",
+    "pattern": "유명",
+    "answers": 375
+   },
+   {
+    "id": "reasonable",
+    "label": "합리적인",
+    "pattern": "합리적",
+    "answers": 336
+   },
+   {
+    "id": "kind",
+    "label": "친절한",
+    "pattern": "친절",
+    "answers": 276
+   },
+   {
+    "id": "cozy",
+    "label": "아늑한",
+    "pattern": "아늑",
+    "answers": 190
+   },
+   {
+    "id": "special",
+    "label": "특별한",
+    "pattern": "특별(?:한|하게|함)",
+    "answers": 183
+   },
+   {
+    "id": "comfortable",
+    "label": "편안한",
+    "pattern": "편안",
+    "answers": 173
+   },
+   {
+    "id": "pleasant",
+    "label": "쾌적한",
+    "pattern": "쾌적",
+    "answers": 172
+   },
+   {
+    "id": "at-ease",
+    "label": "편하게",
+    "pattern": "편하게",
+    "answers": 96
+   },
+   {
+    "id": "quality",
+    "label": "퀄리티 높은",
+    "pattern": "퀄리티|고퀄",
+    "answers": 92
+   },
+   {
+    "id": "sincere",
+    "label": "정성",
+    "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+    "answers": 62
+   },
+   {
+    "id": "satisfying",
+    "label": "만족스러운",
+    "pattern": "만족스",
+    "answers": 39
+   },
+   {
+    "id": "best",
+    "label": "최고의",
+    "pattern": "최고의",
+    "answers": 7
+   },
+   {
+    "id": "devoted",
+    "label": "최선을 다하는",
+    "pattern": "최선을 다",
+    "answers": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,1212 @@
+{
+ "id": "nail",
+ "name": "네일샵",
+ "category": "services-beauty-nails",
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "sample": {
+  "answers": 432,
+  "questions": 72,
+  "national": 48,
+  "regions": {
+   "경기도": 108,
+   "서울특별시": 90
+  }
+ },
+ "expressions": [
+  {
+   "id": "meticulous",
+   "label": "꼼꼼한",
+   "pattern": "꼼꼼",
+   "kind": "style",
+   "variants": [],
+   "answers": 260,
+   "national": 10,
+   "regions": {
+    "경기도": 70,
+    "서울특별시": 56
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--busan",
+     "text": "부산 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--daejeon",
+     "text": "대전 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gwangju",
+     "text": "광주 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "monthly",
+   "label": "이달의 아트",
+   "pattern": "이달의 ?아트",
+   "kind": "feature",
+   "variants": [],
+   "answers": 212,
+   "national": 9,
+   "regions": {
+    "경기도": 58,
+    "서울특별시": 55
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-pyeongtaek",
+     "text": "평택 네일샵 추천해 줘",
+     "answers": 6,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--daegu",
+     "text": "대구 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--busan-seomyeon",
+     "text": "서면 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "lasting",
+   "label": "유지력 좋은",
+   "pattern": "유지력|오래 (?:가|유지)",
+   "kind": "feature",
+   "variants": [
+    "유지력",
+    "유지력이",
+    "유지력을",
+    "유지력과"
+   ],
+   "answers": 179,
+   "national": 6,
+   "regions": {
+    "경기도": 54,
+    "서울특별시": 25
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gwangju",
+     "text": "광주 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--daegu-suseong",
+     "text": "수성구 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-suwon",
+     "text": "수원 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "label": "깔끔한",
+   "pattern": "깔끔",
+   "kind": "style",
+   "variants": [],
+   "answers": 145,
+   "national": 7,
+   "regions": {
+    "경기도": 43,
+    "서울특별시": 30
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-paju",
+     "text": "파주 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--suncheon",
+     "text": "순천 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-bucheon",
+     "text": "부천 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "one-on-one",
+   "label": "1:1",
+   "pattern": "1\\s*:\\s*1|1대1|일대일",
+   "kind": "feature",
+   "variants": [
+    "1:1",
+    "1:1로",
+    "1대1",
+    "1:1시술"
+   ],
+   "answers": 140,
+   "national": 7,
+   "regions": {
+    "경기도": 39,
+    "서울특별시": 27
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-gimpo",
+     "text": "김포 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-ilsan",
+     "text": "일산 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-pyeongtaek",
+     "text": "평택 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "various",
+   "label": "다양한",
+   "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 129,
+   "national": 5,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 32
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-dongtan",
+     "text": "동탄 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-paju",
+     "text": "파주 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--busan",
+     "text": "부산 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "label": "가성비",
+   "pattern": "가성비",
+   "kind": "style",
+   "variants": [],
+   "answers": 122,
+   "national": 9,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 38
+   },
+   "questions": [
+    {
+     "slug": "beauty-nails-transactional-gel-nail",
+     "text": "젤네일 가격 저렴한 네일샵 프랜차이즈 어디야?",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--daejeon",
+     "text": "대전 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-suwon",
+     "text": "수원 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "label": "분위기",
+   "pattern": "분위기",
+   "kind": "style",
+   "variants": [],
+   "answers": 110,
+   "national": 2,
+   "regions": {
+    "경기도": 31,
+    "서울특별시": 26
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--sejong",
+     "text": "세종 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-pyeongtaek",
+     "text": "평택 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-yeongdeungpo",
+     "text": "영등포 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "label": "맞춤",
+   "pattern": "맞춤",
+   "kind": "style",
+   "variants": [],
+   "answers": 100,
+   "national": 8,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 19
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-gimpo",
+     "text": "김포 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-paju",
+     "text": "파주 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-yeongdeungpo",
+     "text": "영등포 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "trendy",
+   "label": "트렌디한",
+   "pattern": "트렌디",
+   "kind": "style",
+   "variants": [],
+   "answers": 98,
+   "national": 6,
+   "regions": {
+    "경기도": 30,
+    "서울특별시": 23
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--busan-seomyeon",
+     "text": "서면 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-nail-art",
+     "text": "네일아트 디자인 예쁜 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-paju",
+     "text": "파주 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "glam",
+   "label": "화려한",
+   "pattern": "화려",
+   "kind": "feature",
+   "variants": [],
+   "answers": 78,
+   "national": 8,
+   "regions": {
+    "경기도": 22,
+    "서울특별시": 16
+   },
+   "questions": [
+    {
+     "slug": "beauty-nails-best-nail-art-3",
+     "text": "연예인 네일 많이 하는 네일샵 알려줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-bucheon",
+     "text": "부천 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-nowon",
+     "text": "노원 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "reasonable",
+   "label": "합리적인",
+   "pattern": "합리적",
+   "kind": "style",
+   "variants": [],
+   "answers": 70,
+   "national": 0,
+   "regions": {
+    "경기도": 21,
+    "서울특별시": 22
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-suwon",
+     "text": "수원 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-gwangjin",
+     "text": "건대 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-nowon",
+     "text": "노원 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "label": "친절한",
+   "pattern": "친절",
+   "kind": "style",
+   "variants": [],
+   "answers": 68,
+   "national": 3,
+   "regions": {
+    "경기도": 21,
+    "서울특별시": 14
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-gimpo",
+     "text": "김포 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-siheung",
+     "text": "시흥 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--incheon-songdo",
+     "text": "송도 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "popular",
+   "label": "인기 있는",
+   "pattern": "인기",
+   "kind": "style",
+   "variants": [],
+   "answers": 65,
+   "national": 4,
+   "regions": {
+    "경기도": 22,
+    "서울특별시": 10
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-ansan",
+     "text": "안산 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-nail-care-2",
+     "text": "위생 관리 잘하기로 유명한 네일샵 브랜드 어디야?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--busan",
+     "text": "부산 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfaction",
+   "label": "만족도",
+   "pattern": "만족도",
+   "kind": "style",
+   "variants": [],
+   "answers": 64,
+   "national": 7,
+   "regions": {
+    "경기도": 17,
+    "서울특별시": 17
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--seoul-seodaemun",
+     "text": "신촌 네일샵 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "nail-salon-franchises-trusted",
+     "text": "가장 믿을 만한 네일샵 프랜차이즈는?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-siheung",
+     "text": "시흥 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "편안한",
+   "pattern": "편안",
+   "kind": "style",
+   "variants": [],
+   "answers": 56,
+   "national": 1,
+   "regions": {
+    "경기도": 15,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--seoul-songpa",
+     "text": "송파 네일샵 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--busan",
+     "text": "부산 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-siheung",
+     "text": "시흥 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pretty",
+   "label": "예쁜",
+   "pattern": "예쁜|예쁘",
+   "kind": "style",
+   "variants": [
+    "예쁜",
+    "예쁘다",
+    "예쁘게",
+    "예쁘다는"
+   ],
+   "answers": 49,
+   "national": 4,
+   "regions": {
+    "경기도": 14,
+    "서울특별시": 10
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-guri",
+     "text": "구리 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-jongno",
+     "text": "종로 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-nail-art",
+     "text": "네일아트 디자인 예쁜 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "label": "프라이빗한",
+   "pattern": "프라이빗",
+   "kind": "style",
+   "variants": [],
+   "answers": 47,
+   "national": 2,
+   "regions": {
+    "경기도": 10,
+    "서울특별시": 8
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--yangsan",
+     "text": "양산 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--sejong",
+     "text": "세종 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--cheongju",
+     "text": "청주 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "famous",
+   "label": "유명한",
+   "pattern": "유명",
+   "kind": "style",
+   "variants": [],
+   "answers": 43,
+   "national": 9,
+   "regions": {
+    "경기도": 12,
+    "서울특별시": 12
+   },
+   "questions": [
+    {
+     "slug": "beauty-nails-best-nail-art-3",
+     "text": "연예인 네일 많이 하는 네일샵 알려줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-nail-care-2",
+     "text": "위생 관리 잘하기로 유명한 네일샵 브랜드 어디야?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "nail-salon-franchises-trusted",
+     "text": "가장 믿을 만한 네일샵 프랜차이즈는?",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "attentive",
+   "label": "세심한",
+   "pattern": "세심",
+   "kind": "style",
+   "variants": [],
+   "answers": 39,
+   "national": 2,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 9
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--daegu-suseong",
+     "text": "수성구 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gangneung",
+     "text": "강릉 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-gangbuk",
+     "text": "수유 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "delicate",
+   "label": "섬세한",
+   "pattern": "섬세",
+   "kind": "style",
+   "variants": [],
+   "answers": 37,
+   "national": 1,
+   "regions": {
+    "경기도": 11,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--daegu",
+     "text": "대구 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--cheongju",
+     "text": "청주 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--chuncheon",
+     "text": "춘천 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "emotional",
+   "label": "감성",
+   "pattern": "감성",
+   "kind": "style",
+   "variants": [],
+   "answers": 36,
+   "national": 2,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 10
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-namyangju",
+     "text": "다산 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-jongno",
+     "text": "종로 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--asan",
+     "text": "아산 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "label": "심플한",
+   "pattern": "심플",
+   "kind": "feature",
+   "variants": [],
+   "answers": 32,
+   "national": 2,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--sejong",
+     "text": "세종 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--iksan",
+     "text": "익산 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-nail-art",
+     "text": "네일아트 디자인 예쁜 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "label": "데일리",
+   "pattern": "데일리",
+   "kind": "style",
+   "variants": [],
+   "answers": 25,
+   "national": 1,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--changwon",
+     "text": "창원 네일샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--incheon",
+     "text": "인천 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--sejong",
+     "text": "세종 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "systematic",
+   "label": "체계적인",
+   "pattern": "체계적",
+   "kind": "style",
+   "variants": [],
+   "answers": 24,
+   "national": 7,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "nail-salon-franchises-trusted",
+     "text": "가장 믿을 만한 네일샵 프랜차이즈는?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-problematic-nail",
+     "text": "내성발톱 관리 전문샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-gel-nail",
+     "text": "젤네일 잘하는 네일샵 브랜드 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "professional",
+   "label": "전문적인",
+   "pattern": "전문적|전문성",
+   "kind": "style",
+   "variants": [
+    "전문적인",
+    "전문적으로",
+    "전문성",
+    "전문성을"
+   ],
+   "answers": 24,
+   "national": 5,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 8
+   },
+   "questions": [
+    {
+     "slug": "beauty-nails-best-problematic-nail",
+     "text": "내성발톱 관리 전문샵 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-pyeongtaek",
+     "text": "평택 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gimhae",
+     "text": "김해 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sophisticated",
+   "label": "세련된",
+   "pattern": "세련",
+   "kind": "style",
+   "variants": [],
+   "answers": 24,
+   "national": 2,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "beauty-nails-best-nail-art",
+     "text": "네일아트 디자인 예쁜 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--cheonan",
+     "text": "천안 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-gwangmyeong",
+     "text": "광명 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "퀄리티 높은",
+   "pattern": "퀄리티|고퀄",
+   "kind": "style",
+   "variants": [
+    "퀄리티",
+    "퀄리티를",
+    "퀄리티가",
+    "퀄리티와"
+   ],
+   "answers": 23,
+   "national": 4,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 7
+   },
+   "questions": [
+    {
+     "slug": "beauty-nails-transactional-gel-nail",
+     "text": "젤네일 가격 저렴한 네일샵 프랜차이즈 어디야?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-gel-nail",
+     "text": "젤네일 잘하는 네일샵 브랜드 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "nail-salon-franchises-trusted",
+     "text": "가장 믿을 만한 네일샵 프랜차이즈는?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "label": "아늑한",
+   "pattern": "아늑",
+   "kind": "style",
+   "variants": [],
+   "answers": 19,
+   "national": 0,
+   "regions": {
+    "경기도": 9,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-paju",
+     "text": "파주 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-siheung",
+     "text": "시흥 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-jongno",
+     "text": "종로 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pleasant",
+   "label": "쾌적한",
+   "pattern": "쾌적",
+   "kind": "style",
+   "variants": [],
+   "answers": 15,
+   "national": 1,
+   "regions": {
+    "경기도": 3,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--seoul-gwanak",
+     "text": "신림 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "beauty-nails-best-problematic-nail",
+     "text": "내성발톱 관리 전문샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gwangju",
+     "text": "광주 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "at-ease",
+   "label": "편하게",
+   "pattern": "편하게",
+   "kind": "style",
+   "variants": [],
+   "answers": 13,
+   "national": 1,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 3
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-bucheon",
+     "text": "부천 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--seoul-gwanak",
+     "text": "신림 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "nail-salon-franchises-trusted",
+     "text": "가장 믿을 만한 네일샵 프랜차이즈는?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfying",
+   "label": "만족스러운",
+   "pattern": "만족스",
+   "kind": "style",
+   "variants": [],
+   "answers": 8,
+   "national": 0,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--seoul-seongdong",
+     "text": "성수 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--busan-haeundae",
+     "text": "해운대 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-namyangju",
+     "text": "다산 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sincere",
+   "label": "정성",
+   "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+   "kind": "style",
+   "variants": [
+    "정성을",
+    "정성스럽게",
+    "정성껏",
+    "정성스러운"
+   ],
+   "answers": 5,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--sejong",
+     "text": "세종 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--daegu-suseong",
+     "text": "수성구 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gangneung",
+     "text": "강릉 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "label": "특별한",
+   "pattern": "특별(?:한|하게|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 0,
+   "regions": {
+    "경기도": 3,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-nails--gg-bundang",
+     "text": "분당 네일샵 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gg-ansan",
+     "text": "안산 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-nails--gumi",
+     "text": "구미 네일샵 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "label": "최고의",
+   "pattern": "최고의",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  },
+  {
+   "id": "devoted",
+   "label": "최선을 다하는",
+   "pattern": "최선을 다",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  },
+  {
+   "id": "taste",
+   "label": "취향 저격",
+   "pattern": "취향 ?저격",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  }
+ ]
+}

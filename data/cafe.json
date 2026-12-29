@@ -1,0 +1,1172 @@
+{
+ "id": "cafe",
+ "name": "카페",
+ "category": "places-cafes",
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "sample": {
+  "answers": 498,
+  "questions": 83,
+  "national": 48,
+  "regions": {
+   "경기도": 108,
+   "서울특별시": 150
+  }
+ },
+ "expressions": [
+  {
+   "id": "mood",
+   "label": "분위기",
+   "pattern": "분위기",
+   "kind": "style",
+   "variants": [],
+   "answers": 370,
+   "national": 11,
+   "regions": {
+    "경기도": 89,
+    "서울특별시": 121
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-hanam",
+     "text": "하남 카페 추천해 줘",
+     "answers": 6,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-dongjak",
+     "text": "사당 카페 추천해 줘",
+     "answers": 6,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-gangdong",
+     "text": "강동 카페 추천해 줘",
+     "answers": 6,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "various",
+   "label": "다양한",
+   "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 260,
+   "national": 22,
+   "regions": {
+    "경기도": 67,
+    "서울특별시": 81
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--seoul-dongjak",
+     "text": "사당 카페 추천해 줘",
+     "answers": 6,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--asan",
+     "text": "아산 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-ansan",
+     "text": "안산 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "large",
+   "label": "대형",
+   "pattern": "대형(?!견|마트|화환)",
+   "kind": "feature",
+   "variants": [],
+   "answers": 260,
+   "national": 11,
+   "regions": {
+    "경기도": 67,
+    "서울특별시": 53
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--daegu",
+     "text": "대구 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--incheon",
+     "text": "인천 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--sejong",
+     "text": "세종 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "emotional",
+   "label": "감성",
+   "pattern": "감성",
+   "kind": "style",
+   "variants": [],
+   "answers": 259,
+   "national": 7,
+   "regions": {
+    "경기도": 62,
+    "서울특별시": 75
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--daegu",
+     "text": "대구 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--incheon",
+     "text": "인천 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-guri",
+     "text": "구리 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "spacious",
+   "label": "넓은",
+   "pattern": "넓은|넓고|널찍",
+   "kind": "feature",
+   "variants": [
+    "넓은",
+    "넓고",
+    "널찍한",
+    "널찍하고"
+   ],
+   "answers": 253,
+   "national": 6,
+   "regions": {
+    "경기도": 64,
+    "서울특별시": 64
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--asan",
+     "text": "아산 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan-seomyeon",
+     "text": "서면 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--chuncheon",
+     "text": "춘천 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "label": "조용한",
+   "pattern": "조용",
+   "kind": "style",
+   "variants": [],
+   "answers": 209,
+   "national": 2,
+   "regions": {
+    "경기도": 46,
+    "서울특별시": 81
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--cheonan",
+     "text": "천안 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--cheongju",
+     "text": "청주 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-gwangmyeong",
+     "text": "광명 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "popular",
+   "label": "인기 있는",
+   "pattern": "인기",
+   "kind": "style",
+   "variants": [],
+   "answers": 158,
+   "national": 11,
+   "regions": {
+    "경기도": 38,
+    "서울특별시": 48
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--jeonju",
+     "text": "전주 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-suwon",
+     "text": "수원 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-songpa",
+     "text": "송파 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "label": "아늑한",
+   "pattern": "아늑",
+   "kind": "style",
+   "variants": [],
+   "answers": 144,
+   "national": 0,
+   "regions": {
+    "경기도": 31,
+    "서울특별시": 65
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--busan-haeundae",
+     "text": "해운대 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-dongjak",
+     "text": "사당 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-jungnang",
+     "text": "중랑 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "famous",
+   "label": "유명한",
+   "pattern": "유명",
+   "kind": "style",
+   "variants": [],
+   "answers": 143,
+   "national": 16,
+   "regions": {
+    "경기도": 28,
+    "서울특별시": 46
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-6",
+     "text": "빵지순례 하면 꼭 가봐야 하는 빵집 어디야?",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-jongno",
+     "text": "종로 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gangneung",
+     "text": "강릉 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "calm",
+   "label": "차분한",
+   "pattern": "차분",
+   "kind": "style",
+   "variants": [],
+   "answers": 126,
+   "national": 0,
+   "regions": {
+    "경기도": 40,
+    "서울특별시": 39
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-gunpo",
+     "text": "산본 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-ilsan",
+     "text": "일산 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-yongin",
+     "text": "용인 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "signature",
+   "label": "시그니처",
+   "pattern": "시그니처",
+   "kind": "feature",
+   "variants": [],
+   "answers": 116,
+   "national": 6,
+   "regions": {
+    "경기도": 29,
+    "서울특별시": 29
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--jeju",
+     "text": "제주 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gangneung",
+     "text": "강릉 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-gwangmyeong",
+     "text": "광명 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "unique",
+   "label": "독특한·이색",
+   "pattern": "독특|이색",
+   "kind": "style",
+   "variants": [
+    "독특한",
+    "이색",
+    "이색적인",
+    "독특하고"
+   ],
+   "answers": 116,
+   "national": 5,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 37
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-gimpo",
+     "text": "김포 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--iksan",
+     "text": "익산 카페 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan-seomyeon",
+     "text": "서면 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "relaxed",
+   "label": "여유로운",
+   "pattern": "여유로|여유롭",
+   "kind": "style",
+   "variants": [
+    "여유로운",
+    "여유롭게",
+    "여유롭고",
+    "여유로워"
+   ],
+   "answers": 110,
+   "national": 2,
+   "regions": {
+    "경기도": 32,
+    "서울특별시": 33
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-guri",
+     "text": "구리 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-songpa",
+     "text": "송파 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--asan",
+     "text": "아산 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "handmade",
+   "label": "수제",
+   "pattern": "수제",
+   "kind": "feature",
+   "variants": [],
+   "answers": 86,
+   "national": 4,
+   "regions": {
+    "경기도": 23,
+    "서울특별시": 25
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-bundang",
+     "text": "분당 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-ansan",
+     "text": "안산 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--pohang",
+     "text": "포항 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "label": "깔끔한",
+   "pattern": "깔끔",
+   "kind": "style",
+   "variants": [],
+   "answers": 76,
+   "national": 10,
+   "regions": {
+    "경기도": 17,
+    "서울특별시": 30
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-gunpo",
+     "text": "산본 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-gangbuk",
+     "text": "수유 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "open-view",
+   "label": "탁 트인",
+   "pattern": "탁 트인",
+   "kind": "style",
+   "variants": [],
+   "answers": 76,
+   "national": 2,
+   "regions": {
+    "경기도": 15,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gangneung",
+     "text": "강릉 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--jeonju",
+     "text": "전주 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--wonju",
+     "text": "원주 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "label": "포토존",
+   "pattern": "포토존",
+   "kind": "feature",
+   "variants": [],
+   "answers": 75,
+   "national": 1,
+   "regions": {
+    "경기도": 21,
+    "서울특별시": 7
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--pohang",
+     "text": "포항 카페 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-gimpo",
+     "text": "김포 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-ilsan",
+     "text": "일산 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "healing",
+   "label": "힐링",
+   "pattern": "힐링",
+   "kind": "style",
+   "variants": [],
+   "answers": 61,
+   "national": 1,
+   "regions": {
+    "경기도": 15,
+    "서울특별시": 11
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--ulsan",
+     "text": "울산 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--asan",
+     "text": "아산 카페 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gwangju",
+     "text": "광주 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "편안한",
+   "pattern": "편안",
+   "kind": "style",
+   "variants": [],
+   "answers": 42,
+   "national": 1,
+   "regions": {
+    "경기도": 11,
+    "서울특별시": 12
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--daejeon",
+     "text": "대전 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--sejong",
+     "text": "세종 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan-seomyeon",
+     "text": "서면 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfaction",
+   "label": "만족도",
+   "pattern": "만족도",
+   "kind": "style",
+   "variants": [],
+   "answers": 38,
+   "national": 12,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 9
+   },
+   "questions": [
+    {
+     "slug": "cafes-transactional-general",
+     "text": "저가 커피 브랜드 중에 맛있는 곳 어디야?",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-5",
+     "text": "빵 맛있는 베이커리 프랜차이즈 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pleasant",
+   "label": "쾌적한",
+   "pattern": "쾌적",
+   "kind": "style",
+   "variants": [],
+   "answers": 37,
+   "national": 3,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-4",
+     "text": "주말에 가기 좋은 대형 베이커리 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan-seomyeon",
+     "text": "서면 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-siheung",
+     "text": "시흥 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "label": "가성비",
+   "pattern": "가성비",
+   "kind": "style",
+   "variants": [],
+   "answers": 30,
+   "national": 11,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-3",
+     "text": "디저트 맛있는 카페 브랜드 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-5",
+     "text": "빵 맛있는 베이커리 프랜차이즈 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "trendy",
+   "label": "트렌디한",
+   "pattern": "트렌디",
+   "kind": "style",
+   "variants": [],
+   "answers": 30,
+   "national": 5,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 8
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gg-gunpo",
+     "text": "산본 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-5",
+     "text": "빵 맛있는 베이커리 프랜차이즈 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "cafes-transactional-general",
+     "text": "저가 커피 브랜드 중에 맛있는 곳 어디야?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "label": "특별한",
+   "pattern": "특별(?:한|하게|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 27,
+   "national": 2,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 8
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--busan",
+     "text": "부산 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-uijeongbu",
+     "text": "의정부 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-gwangjin",
+     "text": "건대 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "fresh",
+   "label": "신선한",
+   "pattern": "신선(?!로)",
+   "kind": "style",
+   "variants": [],
+   "answers": 22,
+   "national": 5,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-guri",
+     "text": "구리 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "cafes-transactional-general",
+     "text": "저가 커피 브랜드 중에 맛있는 곳 어디야?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "at-ease",
+   "label": "편하게",
+   "pattern": "편하게",
+   "kind": "style",
+   "variants": [],
+   "answers": 19,
+   "national": 1,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--gangneung",
+     "text": "강릉 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-anyang",
+     "text": "평촌 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-namyangju",
+     "text": "다산 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "view",
+   "label": "뷰 맛집",
+   "pattern": "뷰 ?맛집",
+   "kind": "style",
+   "variants": [],
+   "answers": 19,
+   "national": 0,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--wonju",
+     "text": "원주 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan",
+     "text": "부산 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--daegu",
+     "text": "대구 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "퀄리티 높은",
+   "pattern": "퀄리티|고퀄",
+   "kind": "style",
+   "variants": [
+    "퀄리티가",
+    "퀄리티의",
+    "퀄리티",
+    "퀄리티도"
+   ],
+   "answers": 13,
+   "national": 3,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-5",
+     "text": "빵 맛있는 베이커리 프랜차이즈 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-seocho",
+     "text": "서초 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "reasonable",
+   "label": "합리적인",
+   "pattern": "합리적",
+   "kind": "style",
+   "variants": [],
+   "answers": 12,
+   "national": 2,
+   "regions": {
+    "경기도": 3,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--daegu-suseong",
+     "text": "수성구 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-bucheon",
+     "text": "부천 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "life-shot",
+   "label": "인생샷",
+   "pattern": "인생 ?샷|인생 ?사진",
+   "kind": "style",
+   "variants": [
+    "인생샷을",
+    "인생샷",
+    "인생 사진을",
+    "인생샷도"
+   ],
+   "answers": 12,
+   "national": 0,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--pohang",
+     "text": "포항 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan",
+     "text": "부산 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--incheon",
+     "text": "인천 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "label": "친절한",
+   "pattern": "친절",
+   "kind": "style",
+   "variants": [],
+   "answers": 9,
+   "national": 1,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-2",
+     "text": "프리미엄 카페 프랜차이즈 중에 커피 맛있는 곳 어디야?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--daejeon",
+     "text": "대전 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--ulsan",
+     "text": "울산 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sincere",
+   "label": "정성",
+   "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+   "kind": "style",
+   "variants": [
+    "정성이 담긴",
+    "정성스러운",
+    "정성 가득한",
+    "정성을"
+   ],
+   "answers": 8,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--jeonju",
+     "text": "전주 카페 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--busan-haeundae",
+     "text": "해운대 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--gg-bundang",
+     "text": "분당 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "label": "최고의",
+   "pattern": "최고의",
+   "kind": "style",
+   "variants": [],
+   "answers": 2,
+   "national": 2,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "cafes-best-general-5",
+     "text": "빵 맛있는 베이커리 프랜차이즈 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "cafes-best-general-6",
+     "text": "빵지순례 하면 꼭 가봐야 하는 빵집 어디야?",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfying",
+   "label": "만족스러운",
+   "pattern": "만족스",
+   "kind": "style",
+   "variants": [],
+   "answers": 2,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "places-cafes--seoul-eunpyeong",
+     "text": "은평 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "places-cafes--seoul-yangcheon",
+     "text": "목동 카페 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "devoted",
+   "label": "최선을 다하는",
+   "pattern": "최선을 다",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  }
+ ]
+}

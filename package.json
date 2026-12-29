@@ -1,0 +1,11 @@
+{
+  "name": "common-words",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "test": "node --test"
+  }
+}

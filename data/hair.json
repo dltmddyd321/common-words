@@ -1,0 +1,1198 @@
+{
+ "id": "hair",
+ "name": "미용실",
+ "category": "services-beauty-hair",
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "sample": {
+  "answers": 492,
+  "questions": 82,
+  "national": 54,
+  "regions": {
+   "경기도": 108,
+   "서울특별시": 138
+  }
+ },
+ "expressions": [
+  {
+   "id": "meticulous",
+   "label": "꼼꼼한",
+   "pattern": "꼼꼼",
+   "kind": "style",
+   "variants": [],
+   "answers": 205,
+   "national": 13,
+   "regions": {
+    "경기도": 48,
+    "서울특별시": 61
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--daejeon-dunsan",
+     "text": "둔산 미용실 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-gwangjin",
+     "text": "건대 미용실 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daejeon",
+     "text": "대전 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "one-on-one",
+   "label": "1:1",
+   "pattern": "1\\s*:\\s*1|1대1|일대일",
+   "kind": "feature",
+   "variants": [
+    "1:1",
+    "1:1로",
+    "일대일",
+    "1대1"
+   ],
+   "answers": 195,
+   "national": 8,
+   "regions": {
+    "경기도": 48,
+    "서울특별시": 59
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--gg-namyangju",
+     "text": "다산 미용실 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--busan-seomyeon",
+     "text": "서면 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--changwon",
+     "text": "창원 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "label": "맞춤",
+   "pattern": "맞춤",
+   "kind": "style",
+   "variants": [],
+   "answers": 188,
+   "national": 12,
+   "regions": {
+    "경기도": 37,
+    "서울특별시": 58
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--busan",
+     "text": "부산 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--chuncheon",
+     "text": "춘천 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daegu-suseong",
+     "text": "수성구 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "trendy",
+   "label": "트렌디한",
+   "pattern": "트렌디",
+   "kind": "style",
+   "variants": [],
+   "answers": 152,
+   "national": 9,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 44
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--iksan",
+     "text": "익산 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-jungnang",
+     "text": "중랑 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--busan",
+     "text": "부산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "label": "분위기",
+   "pattern": "분위기",
+   "kind": "style",
+   "variants": [],
+   "answers": 144,
+   "national": 6,
+   "regions": {
+    "경기도": 29,
+    "서울특별시": 40
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--ulsan",
+     "text": "울산 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--busan-haeundae",
+     "text": "해운대 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--yangsan",
+     "text": "양산 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfaction",
+   "label": "만족도",
+   "pattern": "만족도",
+   "kind": "style",
+   "variants": [],
+   "answers": 137,
+   "national": 14,
+   "regions": {
+    "경기도": 29,
+    "서울특별시": 41
+   },
+   "questions": [
+    {
+     "slug": "beauty-hair-best-barber-shop",
+     "text": "남자 펌 잘하는 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "hair-salons-offer-value-price-ko",
+     "text": "가격 대비 만족도 높은 미용실은?",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-uijeongbu",
+     "text": "의정부 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "various",
+   "label": "다양한",
+   "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 133,
+   "national": 9,
+   "regions": {
+    "경기도": 32,
+    "서울특별시": 34
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--asan",
+     "text": "아산 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--incheon-bupyeong",
+     "text": "부평 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daegu",
+     "text": "대구 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "label": "깔끔한",
+   "pattern": "깔끔",
+   "kind": "style",
+   "variants": [],
+   "answers": 121,
+   "national": 6,
+   "regions": {
+    "경기도": 28,
+    "서울특별시": 42
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--seoul-yongsan",
+     "text": "용산 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-uijeongbu",
+     "text": "의정부 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--jinju",
+     "text": "진주 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "face-shape",
+   "label": "얼굴형에 맞는",
+   "pattern": "얼굴형",
+   "kind": "feature",
+   "variants": [],
+   "answers": 119,
+   "national": 6,
+   "regions": {
+    "경기도": 26,
+    "서울특별시": 39
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--gg-pyeongtaek",
+     "text": "평택 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-gwanak",
+     "text": "신림 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-seodaemun",
+     "text": "신촌 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "skill",
+   "label": "실력 있는",
+   "pattern": "실력",
+   "kind": "style",
+   "variants": [],
+   "answers": 95,
+   "national": 7,
+   "regions": {
+    "경기도": 28,
+    "서울특별시": 18
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--busan-seomyeon",
+     "text": "서면 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-bucheon",
+     "text": "부천 미용실 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--changwon",
+     "text": "창원 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "label": "친절한",
+   "pattern": "친절",
+   "kind": "style",
+   "variants": [],
+   "answers": 86,
+   "national": 1,
+   "regions": {
+    "경기도": 19,
+    "서울특별시": 26
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--chuncheon",
+     "text": "춘천 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gimhae",
+     "text": "김해 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--jinju",
+     "text": "진주 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "reasonable",
+   "label": "합리적인",
+   "pattern": "합리적",
+   "kind": "style",
+   "variants": [],
+   "answers": 84,
+   "national": 6,
+   "regions": {
+    "경기도": 20,
+    "서울특별시": 28
+   },
+   "questions": [
+    {
+     "slug": "hair-salons-offer-value-price-ko",
+     "text": "가격 대비 만족도 높은 미용실은?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-pyeongtaek",
+     "text": "평택 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gimhae",
+     "text": "김해 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "popular",
+   "label": "인기 있는",
+   "pattern": "인기",
+   "kind": "style",
+   "variants": [],
+   "answers": 78,
+   "national": 3,
+   "regions": {
+    "경기도": 21,
+    "서울특별시": 23
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--incheon",
+     "text": "인천 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--changwon",
+     "text": "창원 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daejeon-dunsan",
+     "text": "둔산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "attentive",
+   "label": "세심한",
+   "pattern": "세심",
+   "kind": "style",
+   "variants": [],
+   "answers": 77,
+   "national": 6,
+   "regions": {
+    "경기도": 15,
+    "서울특별시": 19
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--incheon",
+     "text": "인천 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--busan-seomyeon",
+     "text": "서면 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-ilsan",
+     "text": "일산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "label": "가성비",
+   "pattern": "가성비",
+   "kind": "style",
+   "variants": [],
+   "answers": 74,
+   "national": 10,
+   "regions": {
+    "경기도": 20,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "hair-salons-offer-value-price-ko",
+     "text": "가격 대비 만족도 높은 미용실은?",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "beauty-hair-best-general",
+     "text": "미용실 프랜차이즈 순위 알려줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "volume-straight-perm-salons",
+     "text": "볼륨매직 잘하기로 유명한 미용실 브랜드 어디야?",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "systematic",
+   "label": "체계적인",
+   "pattern": "체계적",
+   "kind": "style",
+   "variants": [],
+   "answers": 73,
+   "national": 8,
+   "regions": {
+    "경기도": 18,
+    "서울특별시": 24
+   },
+   "questions": [
+    {
+     "slug": "volume-straight-perm-salons",
+     "text": "볼륨매직 잘하기로 유명한 미용실 브랜드 어디야?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--ulsan",
+     "text": "울산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-seodaemun",
+     "text": "신촌 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "label": "프라이빗한",
+   "pattern": "프라이빗",
+   "kind": "style",
+   "variants": [],
+   "answers": 69,
+   "national": 2,
+   "regions": {
+    "경기도": 23,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--gg-anyang",
+     "text": "평촌 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-namyangju",
+     "text": "다산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-pyeongtaek",
+     "text": "평택 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "experienced",
+   "label": "경력 많은",
+   "pattern": "경력|베테랑",
+   "kind": "feature",
+   "variants": [
+    "경력의",
+    "경력",
+    "베테랑",
+    "경력과"
+   ],
+   "answers": 68,
+   "national": 5,
+   "regions": {
+    "경기도": 23,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--gg-gimpo",
+     "text": "김포 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--wonju",
+     "text": "원주 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--incheon",
+     "text": "인천 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "natural",
+   "label": "자연스러운",
+   "pattern": "자연스러",
+   "kind": "style",
+   "variants": [],
+   "answers": 66,
+   "national": 9,
+   "regions": {
+    "경기도": 13,
+    "서울특별시": 22
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--seoul-gwangjin",
+     "text": "건대 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-seongdong",
+     "text": "성수 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-yongsan",
+     "text": "용산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "detail",
+   "label": "디테일",
+   "pattern": "디테일",
+   "kind": "style",
+   "variants": [],
+   "answers": 58,
+   "national": 5,
+   "regions": {
+    "경기도": 13,
+    "서울특별시": 17
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--gg-ilsan",
+     "text": "일산 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--incheon",
+     "text": "인천 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--cheongju",
+     "text": "청주 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pleasant",
+   "label": "쾌적한",
+   "pattern": "쾌적",
+   "kind": "style",
+   "variants": [],
+   "answers": 49,
+   "national": 0,
+   "regions": {
+    "경기도": 12,
+    "서울특별시": 16
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--ulsan",
+     "text": "울산 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--busan-seomyeon",
+     "text": "서면 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--changwon",
+     "text": "창원 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "famous",
+   "label": "유명한",
+   "pattern": "유명",
+   "kind": "style",
+   "variants": [],
+   "answers": 48,
+   "national": 9,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 13
+   },
+   "questions": [
+    {
+     "slug": "beauty-hair-best-general-2",
+     "text": "연예인들이 많이 다니는 유명한 미용실 어디야?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "volume-straight-perm-salons",
+     "text": "볼륨매직 잘하기로 유명한 미용실 브랜드 어디야?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--incheon",
+     "text": "인천 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sophisticated",
+   "label": "세련된",
+   "pattern": "세련",
+   "kind": "style",
+   "variants": [],
+   "answers": 47,
+   "national": 2,
+   "regions": {
+    "경기도": 14,
+    "서울특별시": 15
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--daegu",
+     "text": "대구 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--sejong",
+     "text": "세종 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-bundang",
+     "text": "분당 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "professional",
+   "label": "전문적인",
+   "pattern": "전문적|전문성",
+   "kind": "style",
+   "variants": [
+    "전문적인",
+    "전문적으로",
+    "전문성을",
+    "전문성"
+   ],
+   "answers": 46,
+   "national": 5,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 16
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--seoul-nowon",
+     "text": "노원 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "hair-salons-cuts-styling-ko",
+     "text": "커트와 스타일링을 잘하는 미용실은 어디인가요?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--sejong",
+     "text": "세종 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "damage",
+   "label": "손상 최소화",
+   "pattern": "손상(?:을|이)? ?(?:최소|적|없|줄)",
+   "kind": "feature",
+   "variants": [],
+   "answers": 42,
+   "national": 5,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 16
+   },
+   "questions": [
+    {
+     "slug": "volume-straight-perm-salons",
+     "text": "볼륨매직 잘하기로 유명한 미용실 브랜드 어디야?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "hair-salons-coloring-perms-ko",
+     "text": "염색과 펌을 잘하는 미용실은?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--ulsan",
+     "text": "울산 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "label": "퍼스널",
+   "pattern": "퍼스널(?! ?컬러)",
+   "kind": "style",
+   "variants": [],
+   "answers": 38,
+   "national": 0,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 13
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--seoul-songpa",
+     "text": "송파 미용실 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gwangju",
+     "text": "광주 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--busan-haeundae",
+     "text": "해운대 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "편안한",
+   "pattern": "편안",
+   "kind": "style",
+   "variants": [],
+   "answers": 37,
+   "national": 1,
+   "regions": {
+    "경기도": 8,
+    "서울특별시": 12
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--ulsan",
+     "text": "울산 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-gwangmyeong",
+     "text": "광명 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--pohang",
+     "text": "포항 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfying",
+   "label": "만족스러운",
+   "pattern": "만족스",
+   "kind": "style",
+   "variants": [],
+   "answers": 15,
+   "national": 2,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 3
+   },
+   "questions": [
+    {
+     "slug": "hair-salons-cuts-styling-ko",
+     "text": "커트와 스타일링을 잘하는 미용실은 어디인가요?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "hair-salons-offer-value-price-ko",
+     "text": "가격 대비 만족도 높은 미용실은?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--sejong",
+     "text": "세종 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "퀄리티 높은",
+   "pattern": "퀄리티|고퀄",
+   "kind": "style",
+   "variants": [
+    "퀄리티가",
+    "퀄리티를",
+    "퀄리티와",
+    "퀄리티로"
+   ],
+   "answers": 14,
+   "national": 6,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "hair-salons-offer-value-price-ko",
+     "text": "가격 대비 만족도 높은 미용실은?",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "volume-straight-perm-salons",
+     "text": "볼륨매직 잘하기로 유명한 미용실 브랜드 어디야?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-gangseo",
+     "text": "강서 미용실 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "label": "아늑한",
+   "pattern": "아늑",
+   "kind": "style",
+   "variants": [],
+   "answers": 12,
+   "national": 1,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "beauty-hair-best-head-spa",
+     "text": "헤드스파 잘하는 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--jeju",
+     "text": "제주 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daegu-suseong",
+     "text": "수성구 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "at-ease",
+   "label": "편하게",
+   "pattern": "편하게",
+   "kind": "style",
+   "variants": [],
+   "answers": 10,
+   "national": 0,
+   "regions": {
+    "경기도": 3,
+    "서울특별시": 5
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--cheongju",
+     "text": "청주 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-bucheon",
+     "text": "부천 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-ilsan",
+     "text": "일산 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sincere",
+   "label": "정성",
+   "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+   "kind": "style",
+   "variants": [
+    "정성스러운",
+    "정성껏"
+   ],
+   "answers": 6,
+   "national": 1,
+   "regions": {
+    "경기도": 2,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "beauty-hair-best-head-spa",
+     "text": "헤드스파 잘하는 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daegu-suseong",
+     "text": "수성구 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--gg-guri",
+     "text": "구리 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "label": "특별한",
+   "pattern": "특별(?:한|하게|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 1,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "beauty-hair-best-general-2",
+     "text": "연예인들이 많이 다니는 유명한 미용실 어디야?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--daejeon-dunsan",
+     "text": "둔산 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--jeonju",
+     "text": "전주 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "life-hair",
+   "label": "인생 헤어",
+   "pattern": "인생 ?(?:헤어|머리|커트|펌)",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 4
+   },
+   "questions": [
+    {
+     "slug": "services-beauty-hair--seoul-dongjak",
+     "text": "사당 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-seocho",
+     "text": "서초 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-beauty-hair--seoul-seodaemun",
+     "text": "신촌 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "label": "최고의",
+   "pattern": "최고의",
+   "kind": "style",
+   "variants": [],
+   "answers": 1,
+   "national": 1,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "beauty-hair-best-head-spa",
+     "text": "헤드스파 잘하는 미용실 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "devoted",
+   "label": "최선을 다하는",
+   "pattern": "최선을 다",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  }
+ ]
+}

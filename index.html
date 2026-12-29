@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>다들 하는 말 | 우리 가게 소개글 속 흔한 표현 찾기</title>
+  <meta name="description" content="가게 소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현에 줄을 긋고 몇 건에 나왔는지 보여 줍니다.">
+  <link rel="canonical" href="https://dltmddyd321.github.io/common-words/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://dltmddyd321.github.io/common-words/">
+  <meta property="og:title" content="우리 가게 소개, 다들 하는 말인가요?">
+  <meta property="og:description" content="소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현에 줄을 그어 드립니다.">
+  <meta property="og:image" content="https://dltmddyd321.github.io/common-words/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="name">다들 하는 말</p>
+  <h1>우리 가게 소개, <span>다들 하는 말인가요?</span></h1>
+  <p>소개글을 붙여 넣으면 같은 업종의 AI 답변에 자주 나온 표현에 줄을 긋고, 몇 건에 나왔는지 적어 드립니다.</p>
+</header>
+
+<main>
+  <form id="form">
+    <div class="field">
+      <label for="text">우리 가게 소개글</label>
+      <textarea id="text" placeholder="가게 소개글을 여기에 붙여 넣어 주세요." required maxlength="5000" aria-describedby="privacy"></textarea>
+      <p id="privacy" class="note">입력한 글은 이 브라우저 안에서만 처리합니다.</p>
+    </div>
+    <div class="field">
+      <label for="industry">업종</label>
+      <select id="industry" required></select>
+    </div>
+    <div class="field">
+      <label for="region">비교 범위</label>
+      <select id="region"></select>
+    </div>
+    <button>줄 그은 결과 보기</button>
+    <p id="error" role="alert"></p>
+  </form>
+
+  <section id="results" aria-labelledby="summary" hidden>
+    <p id="highlight"></p>
+    <ul class="legend">
+      <li><mark class="style">꾸밈말</mark></li>
+      <li><mark class="feature">서비스 특징</mark></li>
+      <li><sup>숫자</sup> 그 표현이 나온 AI 답변 수</li>
+    </ul>
+
+    <h2 id="summary" aria-live="polite"></h2>
+    <p id="sample" class="note"></p>
+    <ol id="hits"></ol>
+
+    <div class="questions">
+      <h3>이런 이야기를 더해 보세요</h3>
+      <ul>
+        <li>어떤 메뉴나 서비스를 제공하나요?</li>
+        <li>언제 이용할 수 있나요?</li>
+        <li>손님이 경험할 수 있는 구체적인 특징은 무엇인가요?</li>
+      </ul>
+    </div>
+  </section>
+  <p id="blank" hidden>소개글을 적으면 여기에 줄을 그어 보여 드립니다.</p>
+</main>
+
+<footer>
+  <p id="source"></p>
+  <p>이 수치는 AI 답변 표본의 관찰 빈도이며 실제 가게 소개글의 사용률이나 고객 수요를 나타내지 않습니다. 표현 목록은 직접 선정했으며 모든 표현을 분석하지 않습니다.</p>
+  <p>출처 <a href="https://www.genrank.com/ko-kr">GenRank.com</a> · 표현 선정과 집계는 자체적으로 했습니다. <a href="https://github.com/dltmddyd321/common-words">코드와 집계 방법</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

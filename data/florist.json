@@ -1,0 +1,1161 @@
+{
+ "id": "florist",
+ "name": "꽃집",
+ "category": "services-events-florists",
+ "source": "GenRank.com",
+ "week": "2026-12-27",
+ "sample": {
+  "answers": 462,
+  "questions": 77,
+  "national": 48,
+  "regions": {
+   "경기도": 108,
+   "서울특별시": 120
+  }
+ },
+ "expressions": [
+  {
+   "id": "colour",
+   "label": "색감",
+   "pattern": "색감",
+   "kind": "feature",
+   "variants": [],
+   "answers": 212,
+   "national": 18,
+   "regions": {
+    "경기도": 50,
+    "서울특별시": 60
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-wedding-bouquet",
+     "text": "웨딩 부케 잘 만드는 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "various",
+   "label": "다양한",
+   "pattern": "다양(?:한|하게|하고|합니다|해요|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 196,
+   "national": 15,
+   "regions": {
+    "경기도": 47,
+    "서울특별시": 47
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gwangju",
+     "text": "광주 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--incheon",
+     "text": "인천 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "label": "맞춤",
+   "pattern": "맞춤",
+   "kind": "style",
+   "variants": [],
+   "answers": 155,
+   "national": 10,
+   "regions": {
+    "경기도": 39,
+    "서울특별시": 44
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--seoul-gangbuk",
+     "text": "수유 꽃집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-gangnam",
+     "text": "강남 꽃집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--sejong",
+     "text": "세종 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "emotional",
+   "label": "감성",
+   "pattern": "감성",
+   "kind": "style",
+   "variants": [],
+   "answers": 154,
+   "national": 14,
+   "regions": {
+    "경기도": 42,
+    "서울특별시": 36
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--chuncheon",
+     "text": "춘천 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gangneung",
+     "text": "강릉 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-dongtan",
+     "text": "동탄 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "stylish",
+   "label": "감각적인",
+   "pattern": "감각적|감각 있",
+   "kind": "style",
+   "variants": [
+    "감각적인",
+    "감각적이고",
+    "감각적",
+    "감각적으로"
+   ],
+   "answers": 143,
+   "national": 12,
+   "regions": {
+    "경기도": 34,
+    "서울특별시": 41
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-wedding-bouquet",
+     "text": "웨딩 부케 잘 만드는 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gwangju",
+     "text": "광주 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "label": "가성비",
+   "pattern": "가성비",
+   "kind": "style",
+   "variants": [],
+   "answers": 125,
+   "national": 13,
+   "regions": {
+    "경기도": 23,
+    "서울특별시": 38
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-flower-subscription",
+     "text": "꽃 정기구독 서비스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-transactional-bouquet",
+     "text": "가격 합리적인 꽃다발 배달 서비스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--incheon-bupyeong",
+     "text": "부평 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "trendy",
+   "label": "트렌디한",
+   "pattern": "트렌디",
+   "kind": "style",
+   "variants": [],
+   "answers": 116,
+   "national": 12,
+   "regions": {
+    "경기도": 28,
+    "서울특별시": 35
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--suncheon",
+     "text": "순천 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-flower-basket",
+     "text": "꽃바구니 당일 배달 잘하는 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "label": "분위기",
+   "pattern": "분위기",
+   "kind": "style",
+   "variants": [],
+   "answers": 112,
+   "national": 9,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 30
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--changwon",
+     "text": "창원 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--incheon-songdo",
+     "text": "송도 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "fresh",
+   "label": "신선한",
+   "pattern": "신선|싱싱",
+   "kind": "feature",
+   "variants": [
+    "싱싱한",
+    "신선한",
+    "싱싱하고",
+    "신선하고"
+   ],
+   "answers": 109,
+   "national": 15,
+   "regions": {
+    "경기도": 27,
+    "서울특별시": 32
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--incheon-bupyeong",
+     "text": "부평 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-gwangjin",
+     "text": "건대 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-flower-subscription",
+     "text": "꽃 정기구독 서비스 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "abundant",
+   "label": "풍성한",
+   "pattern": "풍성",
+   "kind": "feature",
+   "variants": [],
+   "answers": 104,
+   "national": 10,
+   "regions": {
+    "경기도": 20,
+    "서울특별시": 33
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--busan-seomyeon",
+     "text": "서면 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--suncheon",
+     "text": "순천 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "reasonable",
+   "label": "합리적인",
+   "pattern": "합리적",
+   "kind": "style",
+   "variants": [],
+   "answers": 98,
+   "national": 9,
+   "regions": {
+    "경기도": 29,
+    "서울특별시": 24
+   },
+   "questions": [
+    {
+     "slug": "events-florists-transactional-bouquet",
+     "text": "가격 합리적인 꽃다발 배달 서비스 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--daejeon",
+     "text": "대전 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-ansan",
+     "text": "안산 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pretty",
+   "label": "예쁜",
+   "pattern": "예쁜|예쁘",
+   "kind": "style",
+   "variants": [
+    "예쁜",
+    "예쁜꽃",
+    "예쁘게",
+    "예쁘다는"
+   ],
+   "answers": 97,
+   "national": 9,
+   "regions": {
+    "경기도": 29,
+    "서울특별시": 23
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-yongin",
+     "text": "용인 꽃집 추천해 줘",
+     "answers": 5,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-gunpo",
+     "text": "산본 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sophisticated",
+   "label": "세련된",
+   "pattern": "세련",
+   "kind": "style",
+   "variants": [],
+   "answers": 96,
+   "national": 10,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 27
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-uijeongbu",
+     "text": "의정부 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--incheon",
+     "text": "인천 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--busan-haeundae",
+     "text": "해운대 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "label": "특별한",
+   "pattern": "특별(?:한|하게|함)",
+   "kind": "style",
+   "variants": [],
+   "answers": 93,
+   "national": 3,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 33
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-uijeongbu",
+     "text": "의정부 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gwangju",
+     "text": "광주 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-ansan",
+     "text": "안산 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "label": "친절한",
+   "pattern": "친절",
+   "kind": "style",
+   "variants": [],
+   "answers": 79,
+   "national": 0,
+   "regions": {
+    "경기도": 24,
+    "서울특별시": 20
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-gwangmyeong",
+     "text": "광명 꽃집 추천해 줘",
+     "answers": 4,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--jinju",
+     "text": "진주 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--suncheon",
+     "text": "순천 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfaction",
+   "label": "만족도",
+   "pattern": "만족도",
+   "kind": "style",
+   "variants": [],
+   "answers": 66,
+   "national": 9,
+   "regions": {
+    "경기도": 12,
+    "서울특별시": 19
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--sejong",
+     "text": "세종 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-gwanak",
+     "text": "신림 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "popular",
+   "label": "인기 있는",
+   "pattern": "인기",
+   "kind": "style",
+   "variants": [],
+   "answers": 63,
+   "national": 6,
+   "regions": {
+    "경기도": 19,
+    "서울특별시": 12
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--busan",
+     "text": "부산 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-uijeongbu",
+     "text": "의정부 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "special-day",
+   "label": "특별한 날",
+   "pattern": "특별한 날",
+   "kind": "style",
+   "variants": [],
+   "answers": 58,
+   "national": 2,
+   "regions": {
+    "경기도": 16,
+    "서울특별시": 23
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-uijeongbu",
+     "text": "의정부 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-anyang",
+     "text": "평촌 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-bucheon",
+     "text": "부천 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "clean",
+   "label": "깔끔한",
+   "pattern": "깔끔",
+   "kind": "style",
+   "variants": [],
+   "answers": 48,
+   "national": 5,
+   "regions": {
+    "경기도": 13,
+    "서울특별시": 13
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-anyang",
+     "text": "평촌 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-guro",
+     "text": "구로 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "famous",
+   "label": "유명한",
+   "pattern": "유명",
+   "kind": "style",
+   "variants": [],
+   "answers": 37,
+   "national": 6,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 9
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--seoul-seongdong",
+     "text": "성수 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--changwon",
+     "text": "창원 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-flower-subscription",
+     "text": "꽃 정기구독 서비스 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "taste-fit",
+   "label": "취향에 맞춘",
+   "pattern": "취향에 맞",
+   "kind": "style",
+   "variants": [],
+   "answers": 33,
+   "national": 5,
+   "regions": {
+    "경기도": 7,
+    "서울특별시": 7
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-bouquet",
+     "text": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--asan",
+     "text": "아산 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "퀄리티 높은",
+   "pattern": "퀄리티|고퀄",
+   "kind": "style",
+   "variants": [
+    "퀄리티",
+    "퀄리티를",
+    "퀄리티로",
+    "퀄리티가"
+   ],
+   "answers": 32,
+   "national": 9,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 11
+   },
+   "questions": [
+    {
+     "slug": "events-florists-transactional-bouquet",
+     "text": "가격 합리적인 꽃다발 배달 서비스 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "florists-popular-trusted-ko",
+     "text": "가장 믿고 주문할 수 있는 꽃집은?",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-flower-basket",
+     "text": "꽃바구니 당일 배달 잘하는 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "attentive",
+   "label": "세심한",
+   "pattern": "세심",
+   "kind": "style",
+   "variants": [],
+   "answers": 30,
+   "national": 1,
+   "regions": {
+    "경기도": 10,
+    "서울특별시": 6
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--cheongju",
+     "text": "청주 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--chuncheon",
+     "text": "춘천 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-bundang",
+     "text": "분당 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "professional",
+   "label": "전문적인",
+   "pattern": "전문적|전문성",
+   "kind": "style",
+   "variants": [
+    "전문적으로",
+    "전문적인",
+    "전문성",
+    "전문성을"
+   ],
+   "answers": 27,
+   "national": 4,
+   "regions": {
+    "경기도": 6,
+    "서울특별시": 3
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-preserved-flower",
+     "text": "프리저브드 플라워 예쁜 브랜드 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--gg-anyang",
+     "text": "평촌 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-wreath",
+     "text": "화환 배달 빠르게 잘하는 곳 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "sincere",
+   "label": "정성",
+   "pattern": "맛과 정성|(?<![가-힣])정성(?:껏|을|스럽|스러|이 |으로| 가득)",
+   "kind": "style",
+   "variants": [
+    "정성스러운",
+    "정성스럽게",
+    "정성껏",
+    "정성스럽고"
+   ],
+   "answers": 26,
+   "national": 1,
+   "regions": {
+    "경기도": 11,
+    "서울특별시": 7
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-siheung",
+     "text": "시흥 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--incheon-bupyeong",
+     "text": "부평 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-yongsan",
+     "text": "용산 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "unique",
+   "label": "독특한·유니크",
+   "pattern": "독특|유니크",
+   "kind": "style",
+   "variants": [
+    "유니크한",
+    "독특한",
+    "독특하고",
+    "유니크플라워"
+   ],
+   "answers": 24,
+   "national": 3,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 10
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-ilsan",
+     "text": "일산 꽃집 추천해 줘",
+     "answers": 3,
+     "of": 6
+    },
+    {
+     "slug": "events-florists-best-wedding-bouquet",
+     "text": "웨딩 부케 잘 만드는 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-seongdong",
+     "text": "성수 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "at-ease",
+   "label": "편하게",
+   "pattern": "편하게",
+   "kind": "style",
+   "variants": [],
+   "answers": 21,
+   "national": 1,
+   "regions": {
+    "경기도": 5,
+    "서울특별시": 9
+   },
+   "questions": [
+    {
+     "slug": "events-florists-best-wreath",
+     "text": "화환 배달 빠르게 잘하는 곳 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--busan",
+     "text": "부산 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--daegu",
+     "text": "대구 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "satisfying",
+   "label": "만족스러운",
+   "pattern": "만족스",
+   "kind": "style",
+   "variants": [],
+   "answers": 7,
+   "national": 1,
+   "regions": {
+    "경기도": 4,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-anyang",
+     "text": "평촌 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    },
+    {
+     "slug": "florists-popular-trusted-ko",
+     "text": "가장 믿고 주문할 수 있는 꽃집은?",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--busan-seomyeon",
+     "text": "서면 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "label": "아늑한",
+   "pattern": "아늑",
+   "kind": "style",
+   "variants": [],
+   "answers": 4,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--daegu",
+     "text": "대구 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--asan",
+     "text": "아산 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-seongdong",
+     "text": "성수 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "pleasant",
+   "label": "쾌적한",
+   "pattern": "쾌적",
+   "kind": "style",
+   "variants": [],
+   "answers": 3,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-yongin",
+     "text": "용인 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-yongsan",
+     "text": "용산 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--suncheon",
+     "text": "순천 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "편안한",
+   "pattern": "편안",
+   "kind": "style",
+   "variants": [],
+   "answers": 2,
+   "national": 0,
+   "regions": {
+    "경기도": 1,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--gg-gimpo",
+     "text": "김포 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    },
+    {
+     "slug": "services-events-florists--seoul-gwanak",
+     "text": "신림 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "precious",
+   "label": "소중한 순간",
+   "pattern": "소중한",
+   "kind": "style",
+   "variants": [],
+   "answers": 2,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 2
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--seoul-gangbuk",
+     "text": "수유 꽃집 추천해 줘",
+     "answers": 2,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "label": "최고의",
+   "pattern": "최고의",
+   "kind": "style",
+   "variants": [],
+   "answers": 1,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 1
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--seoul-guro",
+     "text": "구로 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "label": "마음을 전하는",
+   "pattern": "마음을 (?:전|담)",
+   "kind": "style",
+   "variants": [],
+   "answers": 1,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": [
+    {
+     "slug": "services-events-florists--pohang",
+     "text": "포항 꽃집 추천해 줘",
+     "answers": 1,
+     "of": 6
+    }
+   ]
+  },
+  {
+   "id": "devoted",
+   "label": "최선을 다하는",
+   "pattern": "최선을 다",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  },
+  {
+   "id": "memorable",
+   "label": "오래 기억될",
+   "pattern": "오래 기억|기억에 남",
+   "kind": "style",
+   "variants": [],
+   "answers": 0,
+   "national": 0,
+   "regions": {
+    "경기도": 0,
+    "서울특별시": 0
+   },
+   "questions": []
+  }
+ ]
+}

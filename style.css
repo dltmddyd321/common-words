@@ -1,0 +1,125 @@
+:root {
+  --ink: #1f2523;
+  --muted: #56605b;
+  --desk: #e9edea;
+  --paper: #fff;
+  --rule: #f3d9d3;
+  --line: #c3ccc6;
+  --control: #7d8a83;
+  --red: #b3261e;
+  --blue: #23549b;
+  --track: #e4e9e6;
+  --radius: 4px;
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 32px;
+  --page: 1160px;
+  --row: 52px; /* 교정지 한 줄의 높이 */
+  --serif: AppleMyungjo, "Nanum Myeongjo", "Noto Serif KR", Batang, serif;
+  color: var(--ink);
+  background: var(--desk);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+[hidden] { display: none !important; }
+a { color: inherit; text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.note { color: var(--muted); font-size: 14px; }
+
+header, main, footer { max-width: var(--page); margin: 0 auto; padding: 0 var(--space-l); }
+header { padding-top: 40px; padding-bottom: 28px; }
+.name { color: var(--red); font-weight: 700; }
+h1 { margin: 4px 0 var(--space-s); font-size: 40px; line-height: 1.25; letter-spacing: -.03em; }
+h1 span { display: inline-block; }
+
+main { display: grid; grid-template-columns: minmax(300px, 380px) minmax(0, 1fr); gap: 40px; align-items: start; }
+
+/* 입력 */
+form { position: sticky; top: var(--space-m); display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-m); }
+.field { min-width: 0; }
+.field:first-child, #error, button { grid-column: 1 / -1; }
+label { display: block; margin-bottom: 6px; font-size: 15px; font-weight: 700; }
+select, textarea {
+  width: 100%;
+  border: 1px solid var(--control);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+}
+select { height: 48px; padding: 0 10px; }
+textarea { display: block; min-height: 220px; margin-bottom: 6px; padding: 14px; line-height: 1.7; resize: vertical; }
+button {
+  height: 52px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover { background: #38423e; }
+button:active { background: #000; }
+#error:not(:empty) { padding: 12px 14px; border-left: 4px solid var(--red); background: var(--paper); }
+
+/* 교정지 */
+#results { scroll-margin-top: var(--space-m); padding: 28px 36px 36px; background: var(--paper); box-shadow: 0 1px 3px #1f252326; }
+#highlight {
+  background: repeating-linear-gradient(transparent 0 calc(var(--row) - 1px), var(--rule) calc(var(--row) - 1px) var(--row));
+  font: 25px/var(--row) var(--serif);
+  white-space: pre-wrap;
+}
+mark { padding-bottom: 3px; background: none; color: inherit; }
+mark.style { border-bottom: 3px solid var(--red); }
+mark.feature { border-bottom: 3px dashed var(--blue); }
+sup { margin: 0 3px; color: var(--red); font: 700 15px/1 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+sup.feature { color: var(--blue); }
+.legend { display: flex; flex-wrap: wrap; gap: var(--space-s) 20px; margin-top: var(--space-m); color: var(--muted); font-size: 14px; }
+.legend sup { margin-left: 0; font-size: 13px; }
+
+/* 표현별 빈도 */
+h2 { margin-top: 36px; font-size: 24px; line-height: 1.4; text-wrap: balance; letter-spacing: -.02em; }
+#hits { margin-top: var(--space-m); }
+#hits > li { display: grid; grid-template-columns: 1fr auto; gap: 6px var(--space-m); padding: 18px 0; border-top: 1px solid var(--line); }
+h3 { font-size: 18px; }
+#hits h3 small { margin-left: 6px; color: var(--muted); font-size: 14px; font-weight: 400; }
+.count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.count strong { color: var(--ink); font-size: 20px; }
+.bar, .details { grid-column: 1 / -1; }
+.bar { height: 10px; background: var(--track); }
+.bar span { display: block; height: 100%; background: var(--red); }
+.bar.feature span { background: var(--blue); }
+.details { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-m); color: var(--muted); font-size: 14px; }
+.details a { padding: 4px 0; }
+
+.questions { padding-top: 24px; border-top: 1px solid var(--line); }
+.questions ul { margin-top: var(--space-s); padding-left: 20px; list-style: disc; }
+#blank { padding: 28px 36px; border: 1px dashed var(--control); color: var(--muted); }
+
+footer { display: grid; gap: 6px; padding-top: 40px; padding-bottom: 48px; color: var(--muted); font-size: 14px; }
+footer a { display: inline-block; padding: 2px 0; }
+
+/* 입력과 결과가 나란히 보이면 결과로 이동하는 버튼이 필요 없다. */
+@media (min-width: 901px) {
+  button { display: none; }
+}
+
+@media (max-width: 900px) {
+  :root { --row: 46px; }
+  header, main, footer { padding-left: 20px; padding-right: 20px; }
+  header { padding-top: 24px; padding-bottom: 20px; }
+  h1 { font-size: 30px; }
+  main { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  form { position: static; }
+  textarea { min-height: 150px; }
+  #results { margin: 0 -20px; padding: 20px 20px 28px; }
+  #highlight { font-size: 21px; }
+  h2 { font-size: 21px; }
+}
