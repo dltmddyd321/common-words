@@ -5,9 +5,9 @@
 <rect x="80" y="246" width="1040" height="304" fill="#fff"/>
 <path d="M120 376H1080M120 496H1080" stroke="#f3d9d3" stroke-width="2"/>
 <g font-family="AppleMyungjo, serif" font-size="60" fill="#1f2523">
-<text x="120" y="350">분위기</text><text x="376" y="350">좋은</text><text x="500" y="350">감성</text><text x="710" y="350">카페입니다.</text>
+<text x="120" y="350">분위기</text><text x="376" y="350">좋은</text><text x="530" y="350">감성</text><text x="740" y="350">카페입니다.</text>
 <text x="120" y="470">최고의</text><text x="360" y="470">커피를 준비합니다.</text>
 </g>
-<path d="M120 366H294M500 366H616M120 486H294" stroke="#b3261e" stroke-width="7"/>
-<g font-size="32" font-weight="700" fill="#b3261e"><text x="304" y="322">370</text><text x="626" y="322">259</text><text x="304" y="442">2</text></g>
+<path d="M120 366H294M530 366H646M120 486H294" stroke="#b3261e" stroke-width="7"/>
+<g font-size="32" font-weight="700" fill="#b3261e"><text x="304" y="322">370</text><text x="656" y="322">259</text><text x="304" y="442">2</text></g>
 </svg>
