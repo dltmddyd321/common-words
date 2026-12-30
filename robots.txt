@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dltmddyd321.github.io/common-words/sitemap.xml

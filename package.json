@@ -6,6 +6,8 @@
   "scripts": {
     "collect": "node scripts/collect.mjs",
     "build:data": "node scripts/build-data.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "build": "node scripts/build-all.mjs",
     "test": "node --test"
   }
 }
