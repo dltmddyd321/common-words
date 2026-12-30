@@ -1,0 +1,54 @@
+name: 주간 GenRank.com 데이터 갱신
+
+# 매주 월요일 09:00 (한국 시간, UTC 00:00)에 자동 실행되고, 필요할 때 수동 실행도 할 수 있다.
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+
+      - name: Node.js 22 준비
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: GenRank.com API v2로 답변 원문 수집
+        # API 키 값은 저장소에 두지 않고 GitHub Actions 시크릿(GENRANK_API_KEY)에서만 읽는다.
+        # 수집 결과 raw/는 .gitignore로 제외되어 커밋·배포되지 않는다.
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: npm run collect
+
+      - name: 표현별로 집계해 data/*.json 갱신
+        run: npm run build:data
+
+      - name: 정적 HTML·robots.txt·sitemap.xml 다시 생성
+        run: npm run build:pages
+
+      - name: 테스트
+        run: npm test
+
+      - name: 바뀐 데이터와 페이지 커밋·푸시
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.html robots.txt sitemap.xml */index.html
+          if git diff --cached --quiet; then
+            echo "바뀐 데이터가 없습니다."
+          else
+            git commit -m "chore: 주간 GenRank.com 데이터 갱신"
+            git push
+          fi
